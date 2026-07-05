@@ -1,0 +1,241 @@
+.tracker-page {
+  padding: 120px 0 80px;
+}
+
+.tracker-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tracker-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.tracker-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 40px;
+}
+
+.tracker-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 25px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stat-card.highlight {
+  border-color: var(--primary);
+  background: linear-gradient(145deg, var(--bg-surface), rgba(230, 57, 70, 0.1));
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--primary);
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  font-family: var(--font-heading);
+  letter-spacing: 1px;
+}
+
+.stat-val {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-main);
+  font-family: var(--font-heading);
+}
+
+.log-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.log-panel h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.log-form {
+  display: flex;
+  gap: 10px;
+}
+
+.log-form input {
+  flex: 1;
+  background-color: var(--bg-surface-light);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+
+.log-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.tracker-main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.progress-section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.progress-header h3 {
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+.progress-header span {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.progress-bar-container {
+  height: 20px;
+  background-color: var(--bg-surface-light);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--neon-accent));
+  box-shadow: var(--shadow-neon);
+  border-radius: 10px;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.motivational-msg {
+  text-align: center;
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.chart-container {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 30px;
+  border-radius: 8px;
+  flex: 1;
+}
+
+.chart-container h3 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.chart-wrapper {
+  height: 400px;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .tracker-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Setup Panel Styles */
+.setup-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.setup-panel h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--text-main);
+}
+
+.setup-panel p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.setup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.setup-form .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.setup-form .input-group label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.setup-form input {
+  background-color: var(--bg-surface-light);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 15px;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  transition: border-color 0.3s ease;
+  font-size: 1.1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.setup-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: inset 0 0 5px rgba(230, 57, 70, 0.2);
+}
